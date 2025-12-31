@@ -1,0 +1,942 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="google-site-verification" content="vC6Og50PA0wAWMVxVJBJffnAn4JR_xbnAC3TDhFHV9M" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Local SEO and Google Business Profile Optimization | Wealthlink Media</title>
+  <meta name="description" content="Wealthlink Media helps local service businesses grow with Local SEO and Google Business Profile optimization. Clear strategy, simple content, and real outcomes." />
+
+  <style>
+    :root{
+      --bg1:#f6f8ff;
+      --bg2:#ffffff;
+      --ink:#101828;
+      --muted:#475467;
+      --muted2:#667085;
+      --line:#e6e9f2;
+      --brand:#2e6bff;
+      --brand2:#7a5cff;
+      --good:#12b76a;
+      --warn:#f79009;
+      --shadow: 0 20px 60px rgba(16,24,40,0.12);
+      --shadow2: 0 12px 28px rgba(16,24,40,0.10);
+      --radius: 18px;
+      --radius2: 26px;
+      --max: 1160px;
+    }
+
+    *{ box-sizing: border-box; }
+    html{ scroll-behavior: smooth; }
+    body{
+      margin:0;
+      font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+      color: var(--ink);
+      background:
+        radial-gradient(900px 520px at 10% 10%, rgba(46,107,255,0.14), transparent 55%),
+        radial-gradient(820px 520px at 90% 0%, rgba(122,92,255,0.14), transparent 55%),
+        radial-gradient(820px 520px at 65% 100%, rgba(18,183,106,0.10), transparent 55%),
+        linear-gradient(180deg, var(--bg1), var(--bg2));
+      line-height: 1.75;
+    }
+
+    a{ color: var(--ink); }
+    .wrap{ max-width: var(--max); margin: 0 auto; padding: 0 18px; }
+
+    .topbar{
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgba(255,255,255,0.78);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--line);
+    }
+    .topbar .inner{
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap: 14px;
+      padding: 14px 0;
+    }
+
+    .brand{
+      display:flex;
+      align-items:center;
+      gap: 12px;
+      text-decoration:none;
+    }
+    .mark{
+      width: 40px;
+      height: 40px;
+      border-radius: 14px;
+      background: linear-gradient(135deg, rgba(46,107,255,0.95), rgba(122,92,255,0.95));
+      box-shadow: 0 16px 30px rgba(46,107,255,0.18);
+    }
+    .brand .name{
+      font-weight: 900;
+      letter-spacing: -0.2px;
+      font-size: 16px;
+    }
+    .brand .sub{
+      display:block;
+      color: var(--muted2);
+      font-size: 12px;
+      margin-top: 2px;
+      font-weight: 600;
+    }
+
+    .nav{
+      display:flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+    }
+    .nav a{
+      text-decoration:none;
+      color: var(--muted);
+      font-size: 13px;
+      font-weight: 700;
+      padding: 8px 10px;
+      border-radius: 12px;
+      border: 1px solid transparent;
+      transition: 180ms ease;
+    }
+    .nav a:hover{
+      color: var(--ink);
+      background: #ffffff;
+      border-color: var(--line);
+      box-shadow: var(--shadow2);
+    }
+
+    .hero{
+      padding: 56px 0 24px;
+    }
+    .heroGrid{
+      display:grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 16px;
+      align-items: stretch;
+    }
+    .heroCard{
+      border-radius: var(--radius2);
+      background:
+        linear-gradient(135deg, rgba(46,107,255,0.10), rgba(122,92,255,0.08), rgba(18,183,106,0.06)),
+        #ffffff;
+      border: 1px solid var(--line);
+      box-shadow: var(--shadow);
+      padding: 28px 22px;
+      position: relative;
+      overflow: hidden;
+    }
+    .heroCard:before{
+      content:"";
+      position:absolute;
+      inset: -120px -180px auto auto;
+      width: 420px;
+      height: 420px;
+      background: radial-gradient(circle at 30% 30%, rgba(46,107,255,0.18), transparent 65%);
+    }
+    .badge{
+      display:inline-flex;
+      align-items:center;
+      gap: 10px;
+      padding: 8px 12px;
+      border-radius: 999px;
+      background: #ffffff;
+      border: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 13px;
+      font-weight: 800;
+      position: relative;
+      z-index: 1;
+    }
+    .dot{
+      width: 9px;
+      height: 9px;
+      border-radius: 999px;
+      background: linear-gradient(135deg, var(--brand), var(--brand2));
+      box-shadow: 0 0 14px rgba(46,107,255,0.25);
+    }
+    h1{
+      margin: 14px 0 10px;
+      font-size: 42px;
+      line-height: 1.12;
+      letter-spacing: -0.6px;
+      position: relative;
+      z-index: 1;
+    }
+    .lead{
+      margin: 0 0 14px;
+      color: var(--muted);
+      font-size: 16px;
+      max-width: 78ch;
+      position: relative;
+      z-index: 1;
+    }
+    .actions{
+      display:flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-top: 14px;
+      position: relative;
+      z-index: 1;
+    }
+    .btn{
+      display:inline-flex;
+      align-items:center;
+      justify-content:center;
+      padding: 12px 14px;
+      border-radius: 14px;
+      text-decoration:none;
+      font-weight: 900;
+      font-size: 14px;
+      border: 1px solid var(--line);
+      transition: 160ms ease;
+    }
+    .btnPrimary{
+      background: linear-gradient(135deg, rgba(46,107,255,0.95), rgba(122,92,255,0.95));
+      color: #ffffff;
+      border: none;
+      box-shadow: 0 18px 40px rgba(46,107,255,0.18);
+    }
+    .btnPrimary:hover{ transform: translateY(-1px); }
+    .btnSoft{
+      background:#ffffff;
+      color: var(--ink);
+      box-shadow: var(--shadow2);
+    }
+    .btnSoft:hover{ transform: translateY(-1px); }
+
+    .side{
+      display:grid;
+      gap: 12px;
+    }
+    .mini{
+      border-radius: var(--radius2);
+      background: #ffffff;
+      border: 1px solid var(--line);
+      box-shadow: var(--shadow2);
+      padding: 18px 16px;
+    }
+    .mini h3{
+      margin: 0 0 6px;
+      font-size: 15px;
+      letter-spacing: -0.2px;
+    }
+    .mini p{
+      margin: 0;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .section{ padding: 46px 0; }
+    .head h2{
+      margin: 0 0 10px;
+      font-size: 30px;
+      letter-spacing: -0.4px;
+    }
+    .head p{
+      margin: 0;
+      color: var(--muted);
+      max-width: 95ch;
+    }
+
+    .grid2{
+      display:grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+      margin-top: 16px;
+      align-items: start;
+    }
+    .panel{
+      border-radius: var(--radius2);
+      background: #ffffff;
+      border: 1px solid var(--line);
+      box-shadow: var(--shadow2);
+      padding: 20px;
+    }
+    .panel p{
+      margin: 0 0 12px;
+      color: var(--muted);
+    }
+    .panel p:last-child{ margin-bottom:0; }
+
+    .pillRow{
+      display:flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 12px;
+    }
+    .pill{
+      padding: 8px 10px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 800;
+      color: var(--muted);
+      background: #ffffff;
+      border: 1px solid var(--line);
+    }
+
+    .service{
+      margin-top: 16px;
+      border-radius: var(--radius2);
+      background: #ffffff;
+      border: 1px solid var(--line);
+      box-shadow: var(--shadow);
+      padding: 22px;
+    }
+    .serviceTop{
+      display:flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 10px;
+    }
+    .serviceTop h3{
+      margin: 0;
+      font-size: 22px;
+      letter-spacing: -0.3px;
+    }
+    .tag{
+      padding: 8px 10px;
+      border-radius: 999px;
+      background: rgba(46,107,255,0.08);
+      border: 1px solid rgba(46,107,255,0.18);
+      color: rgba(16,24,40,0.82);
+      font-size: 12px;
+      font-weight: 900;
+      white-space: nowrap;
+    }
+    .service p{
+      margin: 0 0 12px;
+      color: var(--muted);
+    }
+    .service p strong{ color: var(--ink); }
+
+    .list{
+      list-style: none;
+      padding: 0;
+      margin: 12px 0 0;
+      display:grid;
+      gap: 10px;
+    }
+    .list li{
+      border-radius: 16px;
+      border: 1px solid var(--line);
+      background: #fbfcff;
+      padding: 12px 12px;
+      color: var(--muted);
+    }
+    .list li b{ color: var(--ink); }
+
+    .whyGrid{
+      display:grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 14px;
+      margin-top: 16px;
+      align-items: start;
+    }
+    .score{
+      display:grid;
+      gap: 10px;
+    }
+    .metric{
+      border-radius: 16px;
+      background: #ffffff;
+      border: 1px solid var(--line);
+      box-shadow: var(--shadow2);
+      padding: 14px;
+    }
+    .metric .k{
+      font-weight: 950;
+      letter-spacing: -0.2px;
+      margin: 0 0 6px;
+      font-size: 14px;
+    }
+    .metric .v{
+      margin: 0;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .faq{
+      display:grid;
+      gap: 10px;
+      margin-top: 16px;
+    }
+    details{
+      border-radius: var(--radius2);
+      border: 1px solid var(--line);
+      background: #ffffff;
+      box-shadow: var(--shadow2);
+      padding: 14px 16px;
+    }
+    summary{
+      cursor: pointer;
+      font-weight: 950;
+      color: var(--ink);
+      font-size: 14px;
+      list-style: none;
+    }
+    summary::-webkit-details-marker{ display: none; }
+    details p{
+      margin: 10px 0 0;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .cta{
+      padding: 52px 0 70px;
+    }
+    .ctaBox{
+      border-radius: 32px;
+      background:
+        linear-gradient(135deg, rgba(46,107,255,0.12), rgba(122,92,255,0.10), rgba(18,183,106,0.08)),
+        #ffffff;
+      border: 1px solid var(--line);
+      box-shadow: var(--shadow);
+      padding: 26px 20px;
+      overflow: hidden;
+      position: relative;
+    }
+    .ctaBox:before{
+      content:"";
+      position:absolute;
+      inset: auto -160px -180px auto;
+      width: 520px;
+      height: 520px;
+      background: radial-gradient(circle at 30% 30%, rgba(122,92,255,0.20), transparent 68%);
+    }
+    .ctaGrid{
+      display:grid;
+      grid-template-columns: 1.05fr 0.95fr;
+      gap: 14px;
+      align-items: center;
+      position: relative;
+      z-index: 1;
+    }
+    .ctaGrid h2{
+      margin: 0 0 10px;
+      font-size: 30px;
+      letter-spacing: -0.4px;
+    }
+    .ctaGrid p{
+      margin: 0 0 12px;
+      color: var(--muted);
+      max-width: 95ch;
+    }
+    .ctaSide{
+      border-radius: var(--radius2);
+      border: 1px solid var(--line);
+      background: rgba(255,255,255,0.82);
+      box-shadow: var(--shadow2);
+      padding: 18px 16px;
+    }
+    .ctaSide h3{
+      margin: 0 0 10px;
+      font-size: 16px;
+      letter-spacing: -0.2px;
+    }
+    .ctaSide ul{
+      margin: 0;
+      padding-left: 18px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+    .ctaSide li{ margin: 6px 0; }
+
+    footer{
+      border-top: 1px solid var(--line);
+      padding: 26px 0;
+      color: var(--muted2);
+      font-size: 13px;
+      background: rgba(255,255,255,0.70);
+    }
+    .footerRow{
+      display:flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .footLink{
+      text-decoration: none;
+      color: var(--muted);
+      font-weight: 800;
+      border-bottom: 1px solid rgba(71,84,103,0.35);
+      padding-bottom: 2px;
+    }
+    .footLink:hover{ color: var(--ink); }
+
+    @media (max-width: 980px){
+      .heroGrid{ grid-template-columns: 1fr; }
+      .grid2{ grid-template-columns: 1fr; }
+      .whyGrid{ grid-template-columns: 1fr; }
+      .ctaGrid{ grid-template-columns: 1fr; }
+      h1{ font-size: 36px; }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header class="topbar">
+    <div class="wrap inner">
+      <a class="brand" href="#top" aria-label="Wealthlink Media">
+        <div class="mark" aria-hidden="true"></div>
+        <div>
+          <div class="name">Wealthlink Media</div>
+          <span class="sub">Local SEO and Google Business Profile Optimization</span>
+        </div>
+      </a>
+
+      <nav class="nav" aria-label="Site sections">
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#localseo">Local SEO</a>
+        <a href="#gbp">Google Business Profile</a>
+        <a href="#why">Why Us</a>
+        <a href="#faq">FAQ</a>
+        <a href="#cta">CTA</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <section class="hero">
+      <div class="wrap">
+        <div class="heroGrid">
+
+          <div class="heroCard">
+            <span class="badge"><span class="dot"></span>Local visibility that turns searches into calls</span>
+            <h1>Get found locally and earn trust before the first call</h1>
+            <p class="lead">
+              Local growth is not only about ranking for one keyword. It is about showing up when people are ready to buy,
+              and giving them enough confidence to contact you. That takes a clear local SEO plan plus a strong Google Business Profile.
+            </p>
+            <p class="lead">
+              Wealthlink Media builds local signals that make sense for real customers. We focus on relevance, distance signals, trust signals,
+              and content that answers the questions people ask before they choose a provider.
+            </p>
+
+            <div class="actions">
+              <a class="btn btnPrimary" href="#localseo">Explore Local SEO</a>
+              <a class="btn btnSoft" href="#gbp">Explore Google Business Profile</a>
+            </div>
+
+            <div class="pillRow" aria-label="Topics">
+              <span class="pill">Google Maps visibility</span>
+              <span class="pill">Service area relevance</span>
+              <span class="pill">Local content clarity</span>
+              <span class="pill">Profile trust signals</span>
+            </div>
+          </div>
+
+          <div class="side">
+            <div class="mini">
+              <h3>Who this helps most</h3>
+              <p>
+                Local service businesses that want more qualified calls and better map visibility without guessing.
+              </p>
+            </div>
+            <div class="mini">
+              <h3>What improves first</h3>
+              <p>
+                Profile actions, direction requests, call volume, and higher quality traffic from local searches.
+              </p>
+            </div>
+            <div class="mini">
+              <h3>What makes it stable</h3>
+              <p>
+                Clear services, consistent business info, strong local relevance, and ongoing trust building.
+              </p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="wrap">
+        <div class="head">
+          <h2>About Wealthlink Media</h2>
+          <p>
+            Wealthlink Media helps businesses grow by making them easier to find and easier to trust.
+            We focus on what local customers actually do. They search, they scan results fast, they check the map,
+            they read reviews, and then they call the option that feels most reliable.
+          </p>
+        </div>
+
+        <div class="grid2">
+          <div class="panel">
+            <p>
+              Many businesses try local marketing and get mixed results because the basics are not aligned.
+              Their business details are different across the web. Their Google Business Profile is incomplete.
+              Their website does not clearly explain services and service areas. Or they are visible in one area but invisible in another.
+            </p>
+            <p>
+              We fix this by building a clear local foundation. We align your profile, your website signals, and your local relevance.
+              We keep everything readable and simple, so users understand the value within seconds.
+            </p>
+            <p>
+              Our goal is not just traffic. Our goal is qualified local leads from people who actually need your service now.
+            </p>
+          </div>
+
+          <div class="panel">
+            <p>
+              Local search is competitive. The businesses that win usually do a few things consistently.
+              They keep business information accurate. They maintain a strong Google Business Profile.
+              They publish service pages that answer customer questions. They build trust through reviews and real photos.
+            </p>
+            <p>
+              We take those ideas and turn them into a clear plan you can measure and improve.
+              That is how you build local visibility that holds up over time.
+            </p>
+            <p>
+              This page focuses on two services because they work together. Local SEO supports the website and local relevance,
+              while the Google Business Profile supports map visibility and trust at the moment people decide.
+            </p>
+          </div>
+        </div>
+
+        <div class="pillRow" aria-label="Trust signals">
+          <span class="pill">People first content</span>
+          <span class="pill">Clear local intent</span>
+          <span class="pill">Consistent business info</span>
+          <span class="pill">Better conversion signals</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="section">
+      <div class="wrap">
+        <div class="head">
+          <h2>About Our Services</h2>
+          <p>
+            Local SEO and Google Business Profile optimization are two of the biggest growth levers for a local service business.
+            They help you show up in the map results, the local pack, and the organic results. More importantly,
+            they help customers feel confident that you are real, active, and trusted.
+          </p>
+        </div>
+
+        <div class="grid2">
+          <div class="panel">
+            <p>
+              Local SEO is how we strengthen relevance. It is about service pages, service area language,
+              local content that matches buyer intent, and strong internal signals that show what you do.
+              It also includes consistency of business information and proper local structure.
+            </p>
+            <p>
+              When local SEO is done well, you do not depend on one keyword. You show up for many searches that match your services.
+              That means steadier lead flow.
+            </p>
+          </div>
+          <div class="panel">
+            <p>
+              Google Business Profile optimization is how we strengthen trust at the decision moment.
+              People click the map results, look at photos, check reviews, check hours, and then they call.
+              If your profile is weak, you lose the call even if you rank.
+            </p>
+            <p>
+              When your profile is strong, you get more actions. Calls, direction requests, and website visits.
+              These are the actions that often lead to booked jobs.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="localseo" class="section">
+      <div class="wrap">
+        <div class="head">
+          <h2>Local SEO</h2>
+          <p>
+            Local SEO helps your business appear for the right searches in the right areas.
+            It improves relevance, supports organic rankings, and helps map visibility by reinforcing trust and clarity.
+          </p>
+        </div>
+
+        <div class="service">
+          <div class="serviceTop">
+            <h3>How local SEO actually brings qualified leads</h3>
+            <span class="tag">Relevance, service pages, local signals</span>
+          </div>
+
+          <p>
+            Local SEO is not a single task. It is a system that tells Google and customers what you do, where you do it,
+            and why your business is a good choice. When people search for a service, Google tries to match the search with the best local option.
+            That match depends on clear service information, location relevance, and trust signals.
+          </p>
+
+          <p>
+            <strong>We start with service clarity.</strong> Many sites have vague pages that say they offer many things but explain none of them well.
+            We improve service pages so they answer real questions. What is included. Who it is for. Common problems. What the process looks like.
+            What results to expect. When a page is clear, users stay longer and take action more often.
+          </p>
+
+          <p>
+            <strong>We strengthen service area relevance in a natural way.</strong> People want to know if you serve their area.
+            We use clear service area language that reads like normal human writing. We avoid repeating city names in every line.
+            Instead, we explain what you do in a way that fits local customer intent. This builds relevance and keeps the page trustworthy.
+          </p>
+
+          <p>
+            <strong>We align business details and site structure.</strong> A common issue is inconsistent business information across the web.
+            Another issue is messy internal linking. If Google sees mixed signals, it gets harder to rank.
+            We align key business details, improve site organization, and make sure important pages are easy to find.
+            This helps crawling, indexing, and topical focus.
+          </p>
+
+          <p>
+            <strong>We support the full topic, not only one keyword.</strong> Real customers search in many ways.
+            Some searches are direct, like a service name. Others are problem searches, like a symptom or a situation.
+            We build content that covers those angles naturally. This helps you appear for more searches without stuffing keywords.
+          </p>
+
+          <p>
+            <strong>Real life example.</strong> A local company ranked for its brand name but did not rank for its core service.
+            The service page was too short and did not explain the work. After improving the page structure and adding clear local relevance,
+            the page started attracting qualified visitors who were ready to book. Calls increased because the content matched what people expected.
+          </p>
+
+          <p>
+            Local SEO is how you build steady traffic that does not disappear when paid ads stop.
+            When the site is clear, consistent, and locally relevant, you earn a stronger position in local search over time.
+          </p>
+
+          <ul class="list" aria-label="Local SEO deliverables">
+            <li><b>Service pages that convert:</b> clear sections, simple language, and real buyer questions answered.</li>
+            <li><b>Service area relevance:</b> natural local context that supports local rankings without spam signals.</li>
+            <li><b>Site structure signals:</b> clean navigation and internal linking that shows what matters most.</li>
+            <li><b>Consistency checks:</b> align key business details so search engines see one clear identity.</li>
+            <li><b>Topical depth:</b> content that covers real search intent variations in a natural way.</li>
+          </ul>
+
+          <p style="margin-top:14px;">
+            Learn more here:
+            <a href="https://wealthlinkmedia.com/local-seo/">Local SEO</a>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="gbp" class="section">
+      <div class="wrap">
+        <div class="head">
+          <h2>Google Business Profile Optimization</h2>
+          <p>
+            Your Google Business Profile is often the first place customers judge your business.
+            A strong profile increases calls, direction requests, and website clicks from local map results.
+          </p>
+        </div>
+
+        <div class="service">
+          <div class="serviceTop">
+            <h3>Turn profile views into real calls and bookings</h3>
+            <span class="tag">Maps visibility, trust signals, actions</span>
+          </div>
+
+          <p>
+            The Google Business Profile is not just a listing. It is a decision page.
+            People check it when they are close to buying. They look for signs that you are real, active, and trusted.
+            That is why optimization is not only filling out a few fields. It is building a profile that removes doubts fast.
+          </p>
+
+          <p>
+            <strong>We start with accuracy and completeness.</strong> If hours, service categories, or contact details are unclear,
+            customers hesitate and Google can reduce visibility. We ensure the core details are correct and complete.
+            This includes service categories, business description, service areas, and key attributes that help customers understand your offering.
+          </p>
+
+          <p>
+            <strong>We strengthen trust signals that influence the call.</strong> Reviews, photos, and helpful posts build confidence.
+            Customers want to see recent activity. They want to see proof of quality and professionalism.
+            A strong profile uses real world content that supports the service promise, and it stays consistent over time.
+          </p>
+
+          <p>
+            <strong>We improve how your services show up on the profile.</strong> Many businesses list services but do not explain them well.
+            We help the services read clearly so users quickly understand what you do. This also improves relevance signals.
+            When the profile and website match, your local footprint becomes stronger.
+          </p>
+
+          <p>
+            <strong>We focus on actions, not vanity views.</strong> The goal is more phone calls, more direction requests, and more qualified leads.
+            We structure the profile to encourage those actions, including strong call intent prompts, clean media, and consistent updates.
+          </p>
+
+          <p>
+            <strong>Real life example.</strong> A business ranked on the map but got few calls.
+            The profile had outdated hours, weak photos, and a thin description. After cleanup and better service messaging,
+            calls increased because users finally trusted what they saw. That is the real value of profile optimization.
+          </p>
+
+          <p>
+            A strong profile helps you win at the moment of decision. It improves click confidence, reduces bounce behavior,
+            and supports local visibility. When customers feel safe choosing you, they call.
+          </p>
+
+          <ul class="list" aria-label="Google Business Profile deliverables">
+            <li><b>Profile accuracy:</b> correct details, correct categories, and clear service area signals.</li>
+            <li><b>Trust building assets:</b> better photos, stronger messaging, and consistent activity.</li>
+            <li><b>Service clarity:</b> clean service descriptions that match customer intent.</li>
+            <li><b>Action focused setup:</b> improve calls, clicks, and direction requests.</li>
+            <li><b>Consistency with website:</b> matching signals that strengthen local relevance.</li>
+          </ul>
+
+          <p style="margin-top:14px;">
+            Learn more here:
+            <a href="https://wealthlinkmedia.com/google-my-business-optimization/">Google My Business Optimization</a>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="why" class="section">
+      <div class="wrap">
+        <div class="head">
+          <h2>Why we are the best fit</h2>
+          <p>
+            We focus on what local customers do in real life. They search, they compare, they check the map, and they choose fast.
+            Our work is built to win in that moment with clarity, trust, and consistency.
+          </p>
+        </div>
+
+        <div class="whyGrid">
+          <div class="panel">
+            <p>
+              <strong>We keep the strategy simple.</strong> You should understand what is being improved and why it matters.
+              We avoid confusing talk and focus on the actions that lead to more calls and booked jobs.
+            </p>
+            <p>
+              <strong>We build for buyer intent.</strong> Local traffic is valuable only when it turns into leads.
+              That is why we focus on service clarity, trust, and conversion signals instead of chasing random metrics.
+            </p>
+            <p>
+              <strong>We align the whole local footprint.</strong> When your website and Google Business Profile tell the same clear story,
+              Google and customers trust you more. That alignment is often what separates the winners from the average results.
+            </p>
+          </div>
+
+          <div class="score" aria-label="Highlights">
+            <div class="metric">
+              <p class="k">Local relevance</p>
+              <p class="v">Clear services plus clear service areas, written like a human, built for real searches.</p>
+            </div>
+            <div class="metric">
+              <p class="k">Trust signals</p>
+              <p class="v">Profiles and pages that reduce doubt fast with consistent info and strong presentation.</p>
+            </div>
+            <div class="metric">
+              <p class="k">Action focused work</p>
+              <p class="v">We care about calls, direction requests, and qualified leads, not only impressions.</p>
+            </div>
+            <div class="metric">
+              <p class="k">Clean execution</p>
+              <p class="v">Organized structure, clear intent, and practical improvements that compound over time.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="section">
+      <div class="wrap">
+        <div class="head">
+          <h2>FAQ</h2>
+          <p>
+            Quick answers to common questions about local SEO and Google Business Profile optimization.
+          </p>
+        </div>
+
+        <div class="faq">
+          <details>
+            <summary>Which one should come first, local SEO or profile optimization?</summary>
+            <p>
+              In most cases they should be improved together. The profile helps you win the call today, and local SEO helps you earn stronger reach over time.
+            </p>
+          </details>
+
+          <details>
+            <summary>Will better profile optimization help map visibility?</summary>
+            <p>
+              A stronger profile can help by improving relevance and trust signals. You also need consistent website signals and clear services to support it.
+            </p>
+          </details>
+
+          <details>
+            <summary>Do you need to mention every city on the page?</summary>
+            <p>
+              No. It is better to write naturally and clearly. We use service area language that supports relevance without looking spammy.
+            </p>
+          </details>
+
+          <details>
+            <summary>How do you measure progress?</summary>
+            <p>
+              We look at real actions like calls, direction requests, and website clicks, plus improvements in local rankings and visibility over time.
+            </p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section id="cta" class="cta">
+      <div class="wrap">
+        <div class="ctaBox">
+          <div class="ctaGrid">
+            <div>
+              <h2>Ready to grow your local visibility and win more calls</h2>
+              <p>
+                If your business is not getting enough local leads, the issue is usually clarity, trust, or consistency.
+                Strengthen your local SEO, improve your Google Business Profile, and make it easy for customers to choose you.
+              </p>
+              <p>
+                Use the links below to visit the official homepage and the public project page.
+              </p>
+              <div class="actions">
+                <a class="btn btnPrimary" href="https://wealthlinkmedia.com/">Visit Wealthlink Media Home Page</a>
+                <a class="btn btnSoft" href="https://wealthlinkmedia.github.io/wealthlinkmedia/">Visit the GitHub Page</a>
+              </div>
+            </div>
+
+            <div class="ctaSide">
+              <h3>What you gain from these services</h3>
+              <ul>
+                <li>More map visibility for relevant searches</li>
+                <li>More profile actions that lead to calls</li>
+                <li>Clearer service pages that convert</li>
+                <li>Stronger trust through consistent signals</li>
+                <li>Steadier local lead flow over time</li>
+              </ul>
+              <div class="pillRow" style="margin-top: 12px;">
+                <span class="pill">Local growth</span>
+                <span class="pill">More calls</span>
+                <span class="pill">Better trust</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <div class="footerRow">
+        <div>Copyright 2026 All right reserved</div>
+        <div style="display:flex; gap:12px; flex-wrap:wrap;">
+          <a class="footLink" href="https://wealthlinkmedia.com/">Home Page</a>
+          <a class="footLink" href="https://wealthlinkmedia.github.io/wealthlinkmedia/">GitHub Page</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
